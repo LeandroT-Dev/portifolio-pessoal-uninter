@@ -1,0 +1,211 @@
+*{  /* Zerando todas margins e paddings da pagina, e setando uma fonte padrão*/
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+
+/* CABEÇALHO */
+
+header{
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: 33px 33px 33px;
+    width: auto;
+    height: 100px;
+    font-size: 33px;
+    text-align: center;
+    background: black;
+    color: white;
+}
+
+.parag-header{
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+.parag-header a{ /*Este 'a href' Torna o titulo um link para voltar ao index (pagina inicial) do site*/
+    text-decoration: none;
+    color: white;
+}
+
+
+
+/*CORPO DA PAGINA*/
+body{
+    background-color: rgb(14, 14, 14);
+}
+
+/* MAIN */
+.main{
+    margin: 200px auto 200px auto;
+    width: 400px;
+    height: 50px;
+    display: flex;
+    flex-wrap:inherit;
+    flex-direction: row;
+    justify-content: space-between ;
+}
+
+/* Botões - esta seção do código garante o comportamento correto dos botões(a href) com hover, scale etc.*/
+button{
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    height: 30px;
+    background-color: rgb(241, 205, 0);
+    
+    transition: 300ms;
+}
+
+/*Estilo padrão do todos botões do site*/
+button a:link{
+    color: black;  
+    text-decoration: none; 
+}
+
+button a:link:hover{
+    color: rgb(241, 205, 0);
+    transition: 300ms;
+}
+
+button a:visited{
+    color: black;
+    text-decoration: none;
+}
+
+button a:visited:hover{
+    color: rgb(241, 205, 0);
+    transition: 300ms;
+}
+
+button:hover{
+    background-color: black;
+    color: rgb(241, 205, 0);
+    scale: 1.4;
+}
+
+
+/*SECTION*/
+
+section{
+    display: grid;
+    grid-template-columns: 15vw 70vw 15vw;
+    width: auto;
+    color: white;
+}
+
+
+
+/*CONTEÚDO DA SECTION*/
+
+.h1-section{
+    margin: 5px auto;
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+
+.p-section{
+    margin: 0 auto;
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+
+.imagens{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+
+img{
+    display: block;
+    margin: 0 10px 0 0;
+    width: 20%;
+    height: 135px;
+    float: left;
+    padding: 15px;
+    transition: 200ms;
+}
+
+/*Hover de todas imagens do site para efeito estético*/
+img:hover{
+    scale: 1.1;
+    transition: 200ms;
+}
+
+/*Lista idiomas seção formação*/
+.lista-sec{
+    width: 400px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px auto
+    
+}
+
+#paises-img{
+    display: flex;
+    justify-content: center;
+    scale: 0.8;
+}
+
+/*link para trabalhos ja feitos na seção portifólio*/
+#link-port{
+    margin: 10px auto;
+    width: 150px;
+}
+
+/*Tabela contato*/
+table{
+    margin: 20px auto;
+}
+
+/*Estilos dos inputs*/
+#nome{
+    color: white;
+    background: none;
+    border: 1px solid yellow;
+    margin-bottom: 5px;
+}
+
+#email{
+    color: white;
+    background: none;
+    border: 1px solid yellow;
+    margin-bottom: 5px;
+    width: 160px;
+}
+
+#msg{
+    color: white;
+    background: none;
+    border: 1px solid yellow;
+}
+
+#enviar-contato{
+    margin: 10px 80px 0 80px;
+}
+
+/*ACABAMENTOS LATERAIS*/
+.acabamento1{
+    background-color: black;
+    margin-right: 15px;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 8;
+
+}
+
+.acabamento2{
+    background-color: black;
+    margin-left: 15px;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 8;
+
+}
